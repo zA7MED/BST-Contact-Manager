@@ -1,0 +1,33 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# C++ / Qt Build Artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.app/
+*.exe
+
+# Qt Generated Files
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+Makefile*
+*.qmake.stash
+.qmake.cache
+*.pro.user
+*.pro.user.*
+
+# Executables & Local data files
+BST_Contact_Manager
+contacts.txt
